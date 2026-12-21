@@ -100,3 +100,4 @@ PRs are welcome as long as they are not advertisements.
 - [Privnote](https://privnote.com/) — Send self-destructing notes that can only be read once. A way to share sensitive information over an open channel.
 
 * [Remove audio from video](https://remove-audio.com) - Free, browser-based audio remover. Local processing via WebAssembly. No signup, no watermarks. Batch up to 20 clips.
+- [ReMynd](https://remyndai.com) — Desktop app that gives your computer local photographic memory for you and your AI agents. Stored on your computer by default, with local transcription and zero-retention cloud AI endpoints.
